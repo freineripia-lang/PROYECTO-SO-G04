@@ -4,5 +4,5 @@ Este archivo sirve para revisar los commits y donde cada integrante explique lo 
 
 | Integrantes | Rol | Que hace |
 |---|---|---|
-| Freiner |Coordinación, repositorio, Docker y sitio wed | Crea el repositorio y entrega el enlace |
-| Bairon |  Maquinas virtuales, red y scripts  | Instala las dos VMs |
+| Freiner | Administración y direccionamiento del repositorio | Creo el repositorio y entrego el Sprint O |
+| Bairon |  Administrador de la Maquina virtual Debian  | Instala las maquinas virtuales y ejecuta el Docker |
