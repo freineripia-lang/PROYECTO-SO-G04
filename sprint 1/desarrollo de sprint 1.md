@@ -214,15 +214,13 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 ## Ejecución de los comandos para conectar enviar Datos en ambas Maquinas Virtuales
 
 ### Ping maquina grafica enviado con éxito :)
-
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/cef821fe-46a2-4990-9759-d7fb83281b13" />
+<----
 
 ### Ping maquina consola enviado con éxito :)
-
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/50e7217c-b8ae-41fa-9610-11cd70183fd0" />
+<----
 
 # **4-SSH** 
-## "SECURE SHELL controlar de manera remota la consola" El objetivo principal de este punto es saber si estamos haciendo una conexión entre ambas maquinas por SSH para controlar la consola de Rocky Linux por medio de Linux Mint la maquina virtual de la grafica.
+## "SECURE SHELL controlar de manera remota la consola" El objetivo principal de este punto es saber si estamos haciendo una conexión entre ambas maquinas por SSH para controlar la consola de Alma Linux por medio de Debian Live en la maquina virtual de la grafica.
 
 ## Comandos a utilizar para completar este punto
 |Codigo|para que sirve|ejemplo|
@@ -231,26 +229,23 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 |sudo systemctl status sshd|sirve para saber si el servicio esta activo de lo contario el codigo anterior no funcionara|it's rinning|
 
 ## El servicio esta activo
-
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/b687791f-4d7a-40ac-a737-37eed7718b77" />
+<----
 
 ### Captura la sesión SSH abierta con el prompt de la consola
--con esto queda evidente que lo hicimos correctamente los pasos ╰(*°▽°*)╯
+Con esto queda evidente que lo hicimos correctamente los pasos.
 
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/7ae55ba1-a7f2-4128-9ec9-fc89407f88b2" />
+<----
 
 # **Paso FINAL 100% DEL SPRINT 1 (instantáneas)** 
-### Instantanea maquina virtual grafica Linux Mint
+### Instantanea maquina virtual grafica Debian Live
+<----
 
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/53bfcc7c-2261-484a-b897-f8d33e212040" />
-
-### Instantánea maquina virtual grafica Rocky Linux 
-
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/991d3d87-1ed5-4841-bb78-333ea0765c56" />
+### Instantánea maquina virtual grafica Alma Linux 
+<----
 
 ### **-video de 3 minutos 2 commits por integrante 
-- LINK: [https://youtu.be/95-AqUwfWZQ]
-- LINK: [https://www.youtube.com/watch?v=pCTf1GZEyng]
+- LINK: []
+- LINK: []
 
 ## **codigo archivo codigo_sprint1.txt** 
 ### Este Codigo fue enviado el dia miercoles es muy necesario para obtener la nota maxima sin el es Sprint 1 queda descalificado 
