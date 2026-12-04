@@ -12,3 +12,10 @@ Iniciamos con la Instalación de Debian live versión 13.8.0 edicion 64 bits "po
 en esta parte ya está funcionando la maquina con el disco óptico, lista para hacer la partición manual 
 <img width="1915" height="1197" alt="Captura de pantalla 2026-12-03 201439" src="https://github.com/user-attachments/assets/a388dbd0-92f3-4f8d-896e-bc4579313cf1" />
 
+# MAPEO/PARTICIÓN
+
+|ASIGNACIÓN DE MEMORIA|DIR|
+|---------|-----------|
+|Dev1 /sda1-| ext4     |
+|Dev2 /sda2| swap      |
+|Dev3 /sda3| home      |
