@@ -37,8 +37,12 @@ en esta parte ya está funcionando la maquina con el disco óptico, lista para h
 ### Tabla donde se Asignan los Recursos
 <img width="1917" height="1197" alt="cfg particiones" src="https://github.com/user-attachments/assets/b50b6dcb-c0ee-4ebb-abca-0f36b31b2fd5" />
 
-#Captura de Pantalla de los Cuatro Códigos
-<----
+# Nombre de la maquina
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/727d581e-2d2e-4199-bebe-44f606532bd7" />
+
+# PARTICIÓN DE MEMORIA
+<<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/bbdf8c93-689d-41f0-9b46-aad4c7ce3563" />
+
 
 ## Requerimiento de los Dos navegadores **Firefox y Chromium**
 ### Chromium (Version 158.0.8127.88 for Linux)
@@ -51,13 +55,18 @@ en esta parte ya está funcionando la maquina con el disco óptico, lista para h
 - sudo apt install -y chromium gedit
 <----
 
-### **Chromium funcionando**
+# **No dejaba instalar Chromiun**
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/5612f223-2ca9-4bdc-b36b-641fa137f3b3" />
 
-<----
+# **Instalar Chromiun**
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/6a3d7437-f13d-40ff-85b0-e6f74c9de9fd" />
 
-### Curiosidad del dia 1
-- Debian live ya viene con Mozilla Firefox instalado así que solo se procederá
-a mostrar junto al Chromium funcionando
+
+### **Chromium instalado**
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/9f8514e2-99f2-4116-96b9-cfb1f0c2d4b8" />
+
+### Curiosidad del dia 
+- No dejo instalar chromiun por el tiempo del computador host con la maquina virtual
 
 ## Punto 1.3 requerimiento de los Dos editores **gedit y nano**
 **Codigo de instalacion:**
@@ -73,7 +82,7 @@ en paquete.
 ## Captura de pantalla de confirmación paso completado con extito
 - se procede a demostrar que el Chromium el Gedit junto con
 Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en virtual box,
-<----
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/2c51acbe-5d61-4d3a-be01-66f6d5fb77e2" />
 
 ## Captura de la maquina virtual apagada tomado una instantanea
 
@@ -105,7 +114,7 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 |dev4/sda4| var       |
 
 ### Evidencia de que se usa la partición manual
-<----
+
 
 ### Tabla de particion
 
