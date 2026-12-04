@@ -48,7 +48,8 @@ en esta parte ya está funcionando la maquina con el disco óptico, lista para h
 ### Chromium (Version 158.0.8127.88 for Linux)
 ### Gedit (Version 46.2)
 
-<----
+<<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/86a656fa-5e96-48eb-ae3b-5cd5f47bdba0" />
+
 
 **Codigos de instalacion:**
 - sudo apt update
@@ -72,6 +73,8 @@ en esta parte ya está funcionando la maquina con el disco óptico, lista para h
 **Codigo de instalacion:**
 - sudo apt update
 - sudo apt install -y chromium gedit
+  <<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/8391984b-3c36-4b20-866e-607396652bae" />
+
 
 ### Curiosidad del dia 2 
 - Debian Live ya viene con Nano instalado así que solo se procederá
@@ -85,8 +88,8 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 <img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/2c51acbe-5d61-4d3a-be01-66f6d5fb77e2" />
 
 ## Captura de la maquina virtual apagada tomado una instantanea
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/757ed7e3-ab62-4289-a792-4a3e0cf10806" />
 
-<----
 
 # **Punto 2 VMs de la Consola
 ## VMs de consola (g02-consola)
@@ -94,10 +97,6 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 ### Iniciamos con la Instalación del AlmaLinux versión 10.3 XCFE "Por que era la mas liviana de la versión DVD pesaba 16GB mucho para un equipo" con particionado manual
 
 ### Propiedades de la maquina virtual
-<----
-
-### Captura asignación de recursos
-- (Estan planteados obligatoriamente en el pdf **proyecto final** para evitar desconteo de puntos)
 <----
 
 ### Punto a destacar
@@ -114,6 +113,7 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 |dev4/sda4| var       |
 
 ### Evidencia de que se usa la partición manual
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/76236427-f873-42e2-939a-03157604b97a" />
 
 
 ### Tabla de particion
@@ -127,80 +127,25 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 
 ### Captura de particiones confirmadas 
 <----
-
-### Instalación ya finalizada
-<----
-
+# Particion por consola
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/d63d7a41-485c-491c-9555-2abd976dedbd" />
+ 
 ### Maquina funcionando
 <img width="1917" height="1197" alt="maquinavirtualfuncionandosindiscooptico" src="https://github.com/user-attachments/assets/23b24abf-4e87-4246-9493-fdc78fa8a9e3" />
 
-# Ejecución de los 4 códigos para g02-consola
-
-|Codigo|para que sirve|
-|------|--------------|
-|hostname|sirve para saber el nombre del host en este caso go2-consola|
-|lsblk|sirve para ver las particiones en este caso las cuatro que se crearon previamente|
-|df -h|sirve para ver el espacio en disco|
-|cat /etc/fstab| sirve para ver el batch|
-
-### Código 1 host (g02-consola)
-<---
-
-### Codigo 2 lsblk (particion correcta de los /, /home, swam, /var)
-<----
-
-### Código 3 df -h (espacio de disco)
-
-<----
-
-### Código 4 cat /etc/fstab (para ver el contenido de archivo)
-<----
-
-# las 5 Herramientas instaladas
-## Requerido obligatoriamente en el PDF
-
-|HERRAMIENTA|PARA QUE SIRVE|VERSION|
-|---|---|---|
-|MAKE|para automatizar codigo que se repite verifica **GNU MAKE**|4.3|
-|RSYNC|para copiar y sincronizar archivos o carpetas de manera eficiente|3.2.7 protocol v31|
-|CURL|para transferir datos desde o hacia un servidor usando múltiples protocolos (HTTP, HTTPS, FTP etc)|7.76.1 red hat|
-|GIT|para guardar el historial de cambios del código fuente y colaborar en proyectos de software|2.52.0|
-|WGET|para descargar archivos desde internet de forma no interactiva con soporte para descargas recursivas (bajar sitios completos o múltiples carpetas)|V3|
-
-
-### Código de instalación para las 5 herramientas
-"sudo dnf install -y make rsync curl git wget"
-
-### Primera herramienta make (version 4,3) 
-<----
-
-### Segunda herramienta rsync (version 3.2.7 protocol v31)
-<----
-
-### Tercera herramienta curl (versión 7.76.1)
-<----
-
-### cuarta herramienta git (versión 2.52.0)
-<
-
-### Quinta herramienta wget (version V3)
-<----
-
 ### Captura (instantánea **instalacion limpia**) maquina apagada
 **Es aquí en donde se finaliza el punto numero 2 instalación de la consola esta imagen simboliza que todo se cumplio correctamente para asi asegurar la nota maxima** 
-<----
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/28d39af0-97e0-48e9-ab4b-6ccfdae4da54" />
+
 
 # **Punto numero 3 configuracion de Red **
 - sabemos por medio del PDF **proyecto final** que VirtualBox usa NAT así que nuestras dos maquinas tanto la grafica como la de consola no interactuaran entre ellas a través de este tipo de red por lo que se procede a hacer la instalación de adaptadores para hacer posible una comunicación entre las maquinas virtuales se va a realizar en forma ordenada para una clara comprencion del lector.
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/2aa40831-a4df-48ba-8f0c-89484c462728" />
+
 
 ## Configuracion inicial de VMs
 
-**Estado inicial red maquina grafica**
-
-<----
-
-### Estado inicial red maquina consola
-<----
+**Estado inicial red maquina grafica** MAKE Y GIT YA VIENEN INSTALADAS EN EL ALMA LINUX
 
 ## Comandos de uso para este proceso
 
@@ -209,24 +154,17 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 |IP a|sirve para conocer la IP de nuestra maquina virtual asi como la NAT|192.168.56.XX|
 |ping -c 4 (IP)|sirve para enviar los paquetes de datos entre las maquinas y si llegan con exito o se pierden|4 enviados, perdidos, recibidos|
 
-## Ejecución de los comandos para conocer la IP en ambas maquinas virtuales
-
-**Comandos: (ip a) en grafica.
-<----
-
-**Comandos: (ip a) en consola.
-<----
-
 ## DATO IMPORTANTE
 - Es muy necesario anotar la IP del anfitrión en cada maquina para posteriormente completar el segundo código por ejemplo **ping -c 4 192.168.56.XX (maquina grafica)** **ping -c 4 192.168.56.XX (maquina consola)** de lo contario no podrá establecer una comunicación  
 
 ## Ejecución de los comandos para conectar enviar Datos en ambas Maquinas Virtuales
 
 ### Ping maquina grafica enviado con éxito :)
-<----
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/83d1e43d-af87-4df4-a0e2-e799fe88dfb3" />
+
 
 ### Ping maquina consola enviado con éxito :)
-<----
+
 
 # **4-SSH** 
 ## "SECURE SHELL controlar de manera remota la consola" El objetivo principal de este punto es saber si estamos haciendo una conexión entre ambas maquinas por SSH para controlar la consola de Alma Linux por medio de Debian Live en la maquina virtual de la grafica.
@@ -237,26 +175,25 @@ Mozilla Firefox y Nano estan funcionando normalmente en Debian live montado en v
 |SSH usuario@direccion-de-la-consola|sirve para conectar la consola a la grafica a través de los servicios SSH|pepitoperez@192.168.56.xx|
 |sudo systemctl status sshd|sirve para saber si el servicio esta activo de lo contario el codigo anterior no funcionara|it's rinning|
 
-## El servicio esta activo
-<----
-
 ### Captura la sesión SSH abierta con el prompt de la consola
 Con esto queda evidente que lo hicimos correctamente los pasos.
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/c97ba0c9-67a2-41d7-bf52-c45c25ffd513" />
 
-<----
 
 # **Paso FINAL 100% DEL SPRINT 1 (instantáneas)** 
 ### Instantanea maquina virtual grafica Debian Live
 <<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/eb614ff5-2b07-4f0b-a4bc-8d415a1bf97b" />
 
 ### Instantánea maquina virtual grafica Alma Linux 
-<----
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/e944601c-7af9-4692-b625-027e5cea82ff" />
+
 
 ### **-video de 3 minutos 2 commits por integrante 
 - LINK: [https://youtube.com/shorts/larOLCyAW_Y?si=w5WfCZQK2avoXIR1]
 
 ## **codigo archivo codigo_sprint1.txt** 
-### Este Codigo fue enviado el dia miercoles es muy necesario para obtener la nota maxima sin el es Sprint 1 queda descalificado 
+### Este Código fue enviado el día jueves ya que es muy necesario para obtener la nota máxima sin el es Sprint 1 queda descalificado 
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/b1c19991-7601-428b-94e5-ecc70e4af6de" />
 
 ## Recursos importantes para completar el paso
 
@@ -264,15 +201,6 @@ Con esto queda evidente que lo hicimos correctamente los pasos.
 |---|---|
 |NN02-DT7E|codigo subido al campus correspondiente al grupo 2 para que la entrega del sprint 1 sea valida|
 |echo "SU CODIGO" > codigo_sprint1.txt|comando para crear el archivo txt|
-
-## Código en Debian live 
-<----
-
-## Codigo en Alma linux
-<----
-
-## las dos maquinas funcionando correctamente
-<----
 
 ## **DISTRIBUCION DE TRABAJO POR INTEGRANTE DEL EQUIPO**
 
