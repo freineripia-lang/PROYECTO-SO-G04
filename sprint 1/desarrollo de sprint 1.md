@@ -5,6 +5,21 @@
 ### ** 1-VMs gráfica **
 **primer punto VMs gráfica (g02-grafica)**
 Iniciamos con la Instalación de Debian live versión 13.8.0 edicion 64 bits "por economizar recursos de un PC de 8GB" con particionado manual (hasta este punto se cumple que no se borro el disco evitando des conteo de puntos).
+
+### mapeo de particiones
+
+<img width="1917" height="1197" alt="cfg particiones" src="https://github.com/user-attachments/assets/b50b6dcb-c0ee-4ebb-abca-0f36b31b2fd5" />
+### mapeo de particiones memoria raiz
+<img width="1917" height="1197" alt="memoriaraiz" src="https://github.com/user-attachments/assets/1159f35a-76df-4ef3-a7c2-b601bbe8b5f1" />
+### maquina funcionando sin disco optico
+<img width="1917" height="1197" alt="maquinavirtualfuncionandosindiscooptico" src="https://github.com/user-attachments/assets/23b24abf-4e87-4246-9493-fdc78fa8a9e3" />
+### particion manual
+<img width="1917" height="1197" alt="particion manual" src="https://github.com/user-attachments/assets/0e2d1aae-086f-4ca4-b69d-afe9c388c6f3" />
+
+
+
+
+
 ## Propiedades de la maquina virtual ya montada 
 <img width="1915" height="1190" alt="Captura de pantalla 2026-12-03 195402" src="https://github.com/user-attachments/assets/cd46f9be-1789-40c1-b7d0-280b9c280af5" />
 # aquí ya está montado el disco debían 
