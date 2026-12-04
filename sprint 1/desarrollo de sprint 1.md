@@ -247,14 +247,13 @@ Con esto queda evidente que lo hicimos correctamente los pasos.
 
 # **Paso FINAL 100% DEL SPRINT 1 (instantáneas)** 
 ### Instantanea maquina virtual grafica Debian Live
-<----
+<<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/eb614ff5-2b07-4f0b-a4bc-8d415a1bf97b" />
 
 ### Instantánea maquina virtual grafica Alma Linux 
 <----
 
 ### **-video de 3 minutos 2 commits por integrante 
-- LINK: []
-- LINK: []
+- LINK: [https://youtube.com/shorts/larOLCyAW_Y?si=w5WfCZQK2avoXIR1]
 
 ## **codigo archivo codigo_sprint1.txt** 
 ### Este Codigo fue enviado el dia miercoles es muy necesario para obtener la nota maxima sin el es Sprint 1 queda descalificado 
