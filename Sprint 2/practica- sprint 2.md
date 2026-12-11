@@ -26,7 +26,7 @@ permisos de drwxrws
 
 <img width="1024" height="768" alt="permisos de drwxrws---" src="https://github.com/user-attachments/assets/bc9fedec-939c-4aed-8592-b73e7e026f2d" />
 
-el archivo de Ana se supone que se creo correctamente porqué aparece 0 y cuando es 0 significa que esta bien.
+Esta es la creación de sudo y el grupo agregado.
 
 <img width="1024" height="768" alt="ana crea correctamente un archivo" src="https://github.com/user-attachments/assets/9d0c0c57-bf15-45f2-8895-8ed353358356" />
 
