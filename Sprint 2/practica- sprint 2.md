@@ -18,7 +18,7 @@ Estos fueron los usuarios agregados al proyecto
 
 <img width="1024" height="768" alt="usuarios agregados al proyecto" src="https://github.com/user-attachments/assets/e52e9f82-9986-42ae-acd7-ea06d79b095d" />
 
-Fue la creación del /srv/protecto
+Fue la creación del /srv/proyecto
 
 <img width="1024" height="768" alt="creacion de srv proyecto" src="https://github.com/user-attachments/assets/aeb2a681-34f8-49b9-8b03-b158a8f491da" />
 
