@@ -30,7 +30,7 @@ Esta es la creación de sudo y el grupo agregado, también esta el chown y chmod
 
 <img width="1024" height="768" alt="ana crea correctamente un archivo" src="https://github.com/user-attachments/assets/9d0c0c57-bf15-45f2-8895-8ed353358356" />
 
-Estos son los permisos de nobody que fue denegado el permiso.
+Estos son los permisos de ana que fue denegado el permiso.
 
 <img width="1024" height="768" alt="finalizacion de grafica" src="https://github.com/user-attachments/assets/a56b094a-a4b7-4faf-96c9-dd0df5f75d23" />
 
