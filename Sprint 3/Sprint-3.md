@@ -69,8 +69,20 @@ la imagen imagen bajada del desde docker hud
 borrar imagen del Docker rmi
 <img width="1022" height="180" alt="WhatsApp Image 2026-12-21 at 10 50 53 PM" src="https://github.com/user-attachments/assets/37cdefbf-89be-4153-8b92-7034c857d244" />
 
-Se descarga imagen del repositorio Docker hud
+Se descarga imagen del repositorio Docker hud. finaliza el punto 3
 <img width="1146" height="331" alt="WhatsApp Image 2026-12-21 at 10 51 20 PM" src="https://github.com/user-attachments/assets/0bedcc6a-0e0c-4913-adc9-3147fe16da1c" />
+
+en este punto se descarga las dependencias
+<img width="1505" height="977" alt="WhatsApp Image 2026-12-21 at 10 53 21 PM" src="https://github.com/user-attachments/assets/b80cd79d-fad4-41c8-8d09-46c5b855b93a" />
+
+bajando el minikube
+<img width="1552" height="485" alt="WhatsApp Image 2026-12-21 at 10 59 45 PM" src="https://github.com/user-attachments/assets/146b09a4-39ba-4412-a70d-2b8c2667336d" />
+
+bajando los drivers del minikube
+<img width="1562" height="921" alt="WhatsApp Image 2026-12-21 at 11 03 28 PM" src="https://github.com/user-attachments/assets/b9b53182-0055-4366-a98c-6e8da0fc303c" />
+
+
+
 
 
 
