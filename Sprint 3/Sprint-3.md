@@ -53,13 +53,15 @@ Contenedor eliminado
 
 Fecha y hora donde se hizo la inspección detención y eliminación del contenedor g04. termina el punto 2
 <img width="1597" height="972" alt="WhatsApp Image 2026-12-21 at 10 18 38 PM" src="https://github.com/user-attachments/assets/aba51952-3041-4e7e-8a8b-cffdf347f151" />
-<img width="1351" height="651" alt="WhatsApp Image 2026-12-21 at 10 52 09 PM" src="https://github.com/user-attachments/assets/857bed09-7a51-481f-871b-ec1900d53b3a" />
-<img width="1352" height="640" alt="WhatsApp Image 2026-12-21 at 10 52 09 PM (1)" src="https://github.com/user-attachments/assets/b5795af4-cb5c-4c29-b1ba-8e65427fca0e" />
-
 
 
 Subiendo la imagen al repositorio con del Docker hub con Docker push
 <img width="982" height="252" alt="WhatsApp Image 2026-12-21 at 10 32 01 PM" src="https://github.com/user-attachments/assets/f6336c59-9190-4cb1-9240-1deac9e44698" />
+<img width="1351" height="651" alt="WhatsApp Image 2026-12-21 at 10 52 09 PM" src="https://github.com/user-attachments/assets/755392d0-7ca9-49c9-885f-d819e71b76cd" />
+<img width="1352" height="640" alt="WhatsApp Image 2026-12-21 at 10 52 09 PM (1)" src="https://github.com/user-attachments/assets/a991de93-19c7-426b-97e4-2c333d1c395f" />
+
+
+
 
 la imagen imagen bajada del desde docker hud
 <img width="1035" height="500" alt="WhatsApp Image 2026-12-21 at 10 45 41 PM" src="https://github.com/user-attachments/assets/d54670de-afc0-44a0-968c-5bfe4141cca5" />
