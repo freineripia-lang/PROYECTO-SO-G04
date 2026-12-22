@@ -1,9 +1,9 @@
 # Proyecto final Sistema Operativo 2026-S3 G51 
 # universidad del valle - tecnología en desarrollo de sofware
 
- ## Grupo 04 
+ # Grupo 04 
 
- # *Objetivo:
+ # Objetivo:
 
 El objetivo de este proyecto es de montar dos maquinas virtuales con Debian 13.8 en VirtualBox, configurarlas en la maquina de consola instalamos el Debian 13.8 y en la maquina grafica el Almalinux estas debemos configurarlas con la capacidad de almacenamiento del portátil, esto se debe publicar en el Docker Hub una imagen propia la cual se hace el procedimiento el la maquina de la consola y de hay tenemos que instalar los kubernetes son los que se encargan en buscar el numero de contenedores que se pidio y volverlos a crear si alguno desaparece. 
 
