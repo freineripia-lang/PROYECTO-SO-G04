@@ -93,6 +93,10 @@ bajando el minikube
 bajando los drivers del minikube
 <img width="1562" height="921" alt="WhatsApp Image 2026-12-21 at 11 03 28 PM" src="https://github.com/user-attachments/assets/b9b53182-0055-4366-a98c-6e8da0fc303c" />
 
+# Evidencia de lo realizado.
+
+
+
 
 
 
