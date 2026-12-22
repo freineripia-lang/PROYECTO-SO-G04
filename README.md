@@ -29,3 +29,4 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 - [Sprint 1 · Montaje](Sprint-1.md)
 - [Sprint 2 · Servicios](Sprint-2.md)
 - [Sprint 3 · cierre](Sprint-3.md)
+  
