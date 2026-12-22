@@ -1,4 +1,5 @@
 EVIDENCIA DEL TRABAJO
+
 docker inactivo
 <img width="1600" height="429" alt="WhatsApp Image 2026-12-21 at 11 38 08 PM" src="https://github.com/user-attachments/assets/8ee72607-7b97-431a-b4dc-05b3822c018f" />
 
