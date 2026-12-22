@@ -10,6 +10,7 @@ El nproc muestra cuantos procesos hay
 Aqui ejecuta el docker
 <img width="1592" height="772" alt="WhatsApp Image 2026-12-21 at 9 38 25 PM" src="https://github.com/user-attachments/assets/01811768-2fb4-4040-a179-754e92383c26" />
 
+
 esta consola ya esta funcionando con un sprint 3
 <img width="1557" height="800" alt="WhatsApp Image 2026-12-21 at 9 40 59 PM" src="https://github.com/user-attachments/assets/f5c51aae-26fd-4c3a-8228-7b05bdba039d" />
 
@@ -27,6 +28,35 @@ Imagenes descargadas herramientas bajadas
 
 Imagenes existentes hello wordl y la de Docker hub freineripialang. y finaliza el punto 1
 <img width="1562" height="927" alt="WhatsApp Image 2026-12-21 at 10 07 54 PM" src="https://github.com/user-attachments/assets/a9ac21be-7d5d-4fa7-8259-d1652ca68f03" />
+
+Este es el comando que se ejecuta Docker ps
+<img width="1560" height="920" alt="WhatsApp Image 2026-12-21 at 10 12 00 PM" src="https://github.com/user-attachments/assets/6057ed50-aeb6-4313-99b3-6ef70365ef27" />
+
+inspeccion del contenedor
+<img width="1560" height="920" alt="WhatsApp Image 2026-12-21 at 10 12 00 PM" src="https://github.com/user-attachments/assets/ee4524f8-e2bc-45a4-b0aa-9704315bbf2e" />
+
+deteniendo el contenedor
+<img width="1555" height="917" alt="WhatsApp Image 2026-12-21 at 10 13 03 PM" src="https://github.com/user-attachments/assets/f056d4f7-aa60-4257-9983-08eb0ba9716c" />
+
+Contenedores existentes
+<img width="1562" height="916" alt="WhatsApp Image 2026-12-21 at 10 14 22 PM" src="https://github.com/user-attachments/assets/66b3859b-bfef-48b3-b4d1-4bfb6df37e08" />
+
+Se destruye el contenedor Go4
+<img width="1565" height="912" alt="WhatsApp Image 2026-12-21 at 10 14 54 PM" src="https://github.com/user-attachments/assets/e06a6e2c-47cd-426f-be73-59505e64f8d2" />
+
+Contenedor eliminado
+<img width="1521" height="282" alt="WhatsApp Image 2026-12-21 at 10 16 20 PM" src="https://github.com/user-attachments/assets/953439ba-dda2-4d65-9a17-ea6e29b357a5" />
+
+Fecha y hora donde se hizo la inspección detención y eliminación del contenedor g04. termina el punto 2
+<img width="1597" height="972" alt="WhatsApp Image 2026-12-21 at 10 18 38 PM" src="https://github.com/user-attachments/assets/aba51952-3041-4e7e-8a8b-cffdf347f151" />
+
+
+
+
+
+
+
+
 
 
 
