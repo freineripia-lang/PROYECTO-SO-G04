@@ -4,9 +4,36 @@ SPRINT 3
 
 con este esprint finaliza el proyecto. y se explica que se realizo en los pasos
 
-En esta parte se explica sobre los kubernetes
-
-Explicar qué es Pod, un Deployment y un ReplicaSet, y qué hace Minikube
-
 El nproc muestra cuantos procesos hay
 <img width="1517" height="645" alt="WhatsApp Image 2026-12-21 at 8 35 08 PM" src="https://github.com/user-attachments/assets/0138f3ee-cefd-44de-ad70-b46139c252af" />
+
+Aqui ejecuta el docker
+<img width="1592" height="772" alt="WhatsApp Image 2026-12-21 at 9 38 25 PM" src="https://github.com/user-attachments/assets/01811768-2fb4-4040-a179-754e92383c26" />
+
+esta consola ya esta funcionando con un sprint 3
+<img width="1557" height="800" alt="WhatsApp Image 2026-12-21 at 9 40 59 PM" src="https://github.com/user-attachments/assets/f5c51aae-26fd-4c3a-8228-7b05bdba039d" />
+
+Docker esta creando y subiendo las imagenes a Docker hup
+<img width="1562" height="916" alt="WhatsApp Image 2026-12-21 at 9 44 48 PM" src="https://github.com/user-attachments/assets/cf1e68cc-3bb0-4db0-8cc2-0ba740accd58" />
+
+Sha256
+<img width="1566" height="925" alt="WhatsApp Image 2026-12-21 at 9 46 49 PM" src="https://github.com/user-attachments/assets/89042aa7-0415-4e93-b16a-537b13019fd0" />
+
+En esta parte estamos bajando las herramientas git curl nano gcc y dnf
+<img width="1597" height="972" alt="WhatsApp Image 2026-12-21 at 9 59 35 PM" src="https://github.com/user-attachments/assets/f4384131-aaca-41c1-8f86-f07e8798a4c0" />
+
+Imagenes descargadas herramientas bajadas
+<img width="1597" height="975" alt="WhatsApp Image 2026-12-21 at 10 06 34 PM" src="https://github.com/user-attachments/assets/18ad1a32-c3f8-49c5-91c2-18a00500eff5" />
+
+Imagenes existentes hello wordl y la de Docker hub freineripialang. y finaliza el punto 1
+<img width="1562" height="927" alt="WhatsApp Image 2026-12-21 at 10 07 54 PM" src="https://github.com/user-attachments/assets/a9ac21be-7d5d-4fa7-8259-d1652ca68f03" />
+
+
+
+
+
+
+
+
+
+
