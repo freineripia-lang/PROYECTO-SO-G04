@@ -30,11 +30,11 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 - [Sprint 2 · Servicios](https://github.com/freineripia-lang/PROYECTO-SO-G04/blob/main/Sprint%202/practica-%20sprint%202.md)
 - [Sprint 3 · cierre](https://github.com/freineripia-lang/PROYECTO-SO-G04/blob/main/Sprint%203/Sprint-3.md)
 
-## *Cuadro comparativo del instalador:
-
 ## *Conclusiones:
-
+# Freiner Ipia: lo que aprendí en el transcurso de realizar este proyecto fueron los nuevos conocimientos, dificultades en descargar las maquinas y lo que hace cada código ya que fue un reto muy grande en ejecutar cada uno. La dificultad que tuvimos fue la instalación del docker ya que teníamos interferencia con el firewall y la solución fue instalar el firewall por completo y volver a instalar el docker, actualizar el kernel y reiniciar la consola.
+# Bairon Pilcue:
 ## *Uso de inteligencia Artificial:
+La herramienta de Inteligencia Artificial (IA) que utilizamos fue 
 
 ## *Repositorio:
 
