@@ -26,7 +26,7 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 ## Páginas del Proyecto:
 
 - [Sprint 0 · Arranque, paso a paso](Sprint-0.md)
-- [Sprint 1 · Montaje](Sprint-1.md)
-- [Sprint 2 · Servicios](practica-sprint2.md)
-- [Sprint 3 · cierre](Sprint-3.md)
+- [Sprint 1 · Montaje](https://github.com/freineripia-lang/PROYECTO-SO-G04/tree/main/sprint%201)
+- [Sprint 2 · Servicios](https://github.com/freineripia-lang/PROYECTO-SO-G04/blob/main/Sprint%202/practica-%20sprint%202.md)
+- [Sprint 3 · cierre](https://github.com/freineripia-lang/PROYECTO-SO-G04/blob/main/Sprint%203/Sprint-3.md)
   
