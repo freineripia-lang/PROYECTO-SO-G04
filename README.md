@@ -23,20 +23,20 @@ El objetivo de este proyecto es de montar dos maquinas virtuales con Debian 13.8
 
 La versión elegida y su verificación están en la [ficha de versión](plan/ficha-version.md). El reparto de este trabajo se encuentra en el [plan de trabajo](plan/plan-de-trabajo.md).
 
-## Páginas del Proyecto:
+## *Páginas del Proyecto:
 
 - [Sprint 0 · Arranque, paso a paso](Sprint-0.md)
 - [Sprint 1 · Montaje](https://github.com/freineripia-lang/PROYECTO-SO-G04/tree/main/sprint%201)
 - [Sprint 2 · Servicios](https://github.com/freineripia-lang/PROYECTO-SO-G04/blob/main/Sprint%202/practica-%20sprint%202.md)
 - [Sprint 3 · cierre](https://github.com/freineripia-lang/PROYECTO-SO-G04/blob/main/Sprint%203/Sprint-3.md)
 
-## Cuadro comparativo del instalador:
+## *Cuadro comparativo del instalador:
 
-## Conclusiones:
+## *Conclusiones:
 
-## Uso de inteligencia Artificial:
+## *Uso de inteligencia Artificial:
 
-## Repositorio:
+## *Repositorio:
 
 https://github.com/freineripia-lang/PROYECTO-SO-G04
 
