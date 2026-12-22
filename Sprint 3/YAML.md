@@ -1,3 +1,5 @@
+YAML
+
 cat << 'EOF' > ~/sprint3/deployment-g04.yaml
 apiVersion: apps/v1
 kind: Deployment
