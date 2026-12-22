@@ -44,11 +44,35 @@ Contenedores existentes
 Se destruye el contenedor Go4
 <img width="1565" height="912" alt="WhatsApp Image 2026-12-21 at 10 14 54 PM" src="https://github.com/user-attachments/assets/e06a6e2c-47cd-426f-be73-59505e64f8d2" />
 
+Imagenes restantes del hello word
+<img width="1002" height="251" alt="WhatsApp Image 2026-12-21 at 10 51 04 PM" src="https://github.com/user-attachments/assets/42db6427-62eb-4378-9f30-348fbc11b609" />
+
+
 Contenedor eliminado
 <img width="1521" height="282" alt="WhatsApp Image 2026-12-21 at 10 16 20 PM" src="https://github.com/user-attachments/assets/953439ba-dda2-4d65-9a17-ea6e29b357a5" />
 
 Fecha y hora donde se hizo la inspección detención y eliminación del contenedor g04. termina el punto 2
 <img width="1597" height="972" alt="WhatsApp Image 2026-12-21 at 10 18 38 PM" src="https://github.com/user-attachments/assets/aba51952-3041-4e7e-8a8b-cffdf347f151" />
+<img width="1351" height="651" alt="WhatsApp Image 2026-12-21 at 10 52 09 PM" src="https://github.com/user-attachments/assets/857bed09-7a51-481f-871b-ec1900d53b3a" />
+<img width="1352" height="640" alt="WhatsApp Image 2026-12-21 at 10 52 09 PM (1)" src="https://github.com/user-attachments/assets/b5795af4-cb5c-4c29-b1ba-8e65427fca0e" />
+
+
+
+Subiendo la imagen al repositorio con del Docker hub con Docker push
+<img width="982" height="252" alt="WhatsApp Image 2026-12-21 at 10 32 01 PM" src="https://github.com/user-attachments/assets/f6336c59-9190-4cb1-9240-1deac9e44698" />
+
+la imagen imagen bajada del desde docker hud
+<img width="1035" height="500" alt="WhatsApp Image 2026-12-21 at 10 45 41 PM" src="https://github.com/user-attachments/assets/d54670de-afc0-44a0-968c-5bfe4141cca5" />
+
+borrar imagen del Docker rmi
+<img width="1022" height="180" alt="WhatsApp Image 2026-12-21 at 10 50 53 PM" src="https://github.com/user-attachments/assets/37cdefbf-89be-4153-8b92-7034c857d244" />
+
+Se descarga imagen del repositorio Docker hud
+<img width="1146" height="331" alt="WhatsApp Image 2026-12-21 at 10 51 20 PM" src="https://github.com/user-attachments/assets/0bedcc6a-0e0c-4913-adc9-3147fe16da1c" />
+
+
+
+
 
 
 
