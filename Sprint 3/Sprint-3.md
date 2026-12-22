@@ -87,17 +87,22 @@ Se descarga imagen del repositorio Docker hud. finaliza el punto 3
 en este punto se descarga las dependencias
 <img width="1505" height="977" alt="WhatsApp Image 2026-12-21 at 10 53 21 PM" src="https://github.com/user-attachments/assets/b80cd79d-fad4-41c8-8d09-46c5b855b93a" />
 
+
 bajando el minikube
 <img width="1552" height="485" alt="WhatsApp Image 2026-12-21 at 10 59 45 PM" src="https://github.com/user-attachments/assets/146b09a4-39ba-4412-a70d-2b8c2667336d" />
 
 bajando los drivers del minikube
 <img width="1562" height="921" alt="WhatsApp Image 2026-12-21 at 11 03 28 PM" src="https://github.com/user-attachments/assets/b9b53182-0055-4366-a98c-6e8da0fc303c" />
 
-# Evidencia de lo realizado.
 
+los nodos del minicube no puede arrancar poruqe no hay internet
+<img width="1556" height="496" alt="WhatsApp Image 2026-12-21 at 11 41 53 PM" src="https://github.com/user-attachments/assets/eb62a766-2c93-4fcf-a0ef-ac292587bed9" />
 
+error el minikube si se conecta al internet pero no puede acceder a los dns
+<img width="1417" height="467" alt="WhatsApp Image 2026-12-21 at 11 45 08 PM" src="https://github.com/user-attachments/assets/f16b205a-3842-4994-88fe-b4c7c04a3470" />
 
-
+Corriendo el minicube
+<img width="445" height="307" alt="WhatsApp Image 2026-12-21 at 11 52 17 PM" src="https://github.com/user-attachments/assets/2bfbb7ed-e501-4ae2-ad63-17bac3fbfd0a" />
 
 
 
