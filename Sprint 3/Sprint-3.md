@@ -1,4 +1,15 @@
 EVIDENCIA DEL TRABAJO
+docker inactivo
+<img width="1600" height="429" alt="WhatsApp Image 2026-12-21 at 11 38 08 PM" src="https://github.com/user-attachments/assets/8ee72607-7b97-431a-b4dc-05b3822c018f" />
+
+persistencia del error 
+<img width="1167" height="527" alt="WhatsApp Image 2026-12-21 at 11 39 03 PM" src="https://github.com/user-attachments/assets/48f09994-65e1-4312-9f2d-0034550119ab" />
+
+docker seguia sin arrancar 
+<img width="1481" height="650" alt="WhatsApp Image 2026-12-21 at 11 40 10 PM" src="https://github.com/user-attachments/assets/50a5d386-9dc0-4f76-b909-f41d0827f8c7" />
+
+
+
 
 SPRINT 3
 
