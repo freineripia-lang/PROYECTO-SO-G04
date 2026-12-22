@@ -102,6 +102,7 @@ error el minikube si se conecta al internet pero no puede acceder a los dns
 <img width="1417" height="467" alt="WhatsApp Image 2026-12-21 at 11 45 08 PM" src="https://github.com/user-attachments/assets/f16b205a-3842-4994-88fe-b4c7c04a3470" />
 
 Corriendo el minicube
+
 <img width="445" height="307" alt="WhatsApp Image 2026-12-21 at 11 52 17 PM" src="https://github.com/user-attachments/assets/2bfbb7ed-e501-4ae2-ad63-17bac3fbfd0a" />
 
 
