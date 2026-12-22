@@ -1,5 +1,5 @@
 # Proyecto final Sistema Operativo 2026-S3 G51 
-<img width="150" height="503" alt="image" src="https://github.com/user-attachments/assets/a6b6b06e-682d-4dbb-924d-36638cd15a17" />
+<img width="150" height="304" alt="image" src="https://github.com/user-attachments/assets/a6b6b06e-682d-4dbb-924d-36638cd15a17" />
 
 # universidad del valle - tecnología en desarrollo de sofware
 
